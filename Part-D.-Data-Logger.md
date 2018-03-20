@@ -18,7 +18,7 @@ We choose to use the MetroMini's available EEPROM to store data instead of writi
 # **Problem 4. Create your data logger!**
 **a. Use the lab camera or your own camera/cell phone to record and upload a short demo video of your logger in action.**
 
-
+[Theremin Demo](https://youtu.be/X9bhXjEKxyM)
 
 ```
 // Define pins
