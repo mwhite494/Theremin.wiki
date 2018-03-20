@@ -3,8 +3,6 @@
 
 For this portion of the lab, we chose to experiment measuring distance using the VL53L0X sensor instead of the IR distance sensor. The main difference between these two sensors is that the IR distance sensor produces an analog voltage that would be fed into one of the Arduinos analog input pins, whereas the VL53L0X produces a digital output that is transmitted to the Arduino over its I2C bus (pins A4 & A5 on the MetroMini). Using the Adafruit_VL53L0X library, we were able to acquire measurements through a custom data object that allowed for distance to be immediately translated into millimeters. The sensor produced reliable data for distances ranging from about 35 mm to 400 mm.
 
-![distance_sensor](https://ibb.co/fRCUec)
-
 ```
 #include "Adafruit_VL53L0X.h"
 #include <LiquidCrystal.h>
